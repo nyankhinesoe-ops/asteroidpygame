@@ -45,7 +45,13 @@ This project helped me learn:
 
     How to Run the Game
 
-### Step 1: Install Python
+Step 1: Install Python
 Check if Python is installed:
 ```bash
 python --version
+
+Step 2: Install Pygame
+pip install pygame
+
+Step 3: Run the Game
+python astroid.py
